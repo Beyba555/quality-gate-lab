@@ -16,7 +16,8 @@ jobs:
 
       - name: Установить Python 3.11
         uses: actions/setup-python@v5
-        with: python-version: "3.11"
+        with:
+          python-version: "3.11"
 
       - name: Установить Ruff и Pytest
         run: |
@@ -30,4 +31,4 @@ jobs:
         run: ruff check .
 
       - name: Запуск тестов (Pytest)
-        run: pytest
+        run: python -m pytest
